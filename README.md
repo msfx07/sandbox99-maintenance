@@ -57,7 +57,7 @@ To use a custom subdomain (e.g., `maintenance.sandbox99.cc`):
 
 Edit `index.html` to change:
 - Maintenance reason (search for "System upgrades")
-- Expected downtime (search for "2-4 hours")
+- Expected downtime (search for "8-12 hours")
 - Contact email (search for "contact@sandbox99.cc")
 - Social links (LinkedIn, GitHub URLs)
 
